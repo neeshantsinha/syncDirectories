@@ -1,0 +1,24 @@
+# Git
+.git/
+
+# Node.js
+node_modules/
+
+# Flutter / Dart
+.dart_tool/
+build/
+
+# IDE folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
